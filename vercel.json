@@ -1,6 +1,6 @@
 {
   "redirects": [
     { "source": "/shooting-star", "destination": "/", "permanent": false },
-    { "source": "/shooting-star/:path*", "destination": "/:path*", "permanent": false }
+    { "source": "/shooting-star/(.*)", "destination": "/$1", "permanent": false }
   ]
 }
