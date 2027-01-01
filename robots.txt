@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://uponashootingstar.vercel.app/sitemap.xml
